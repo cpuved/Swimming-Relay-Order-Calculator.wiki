@@ -16,5 +16,5 @@ I have sometimes seen my coaches struggle with who to put in a relay team, and f
 
 As there is the constraint of 9 months to complete this Assignment (in addition to other school work) I have decided on the following:
 
-* No user login (no databases for individual people),
+* No user login / indivdual (private) records
 * Upload and export via CSV only (previous calculations also available through the site)
